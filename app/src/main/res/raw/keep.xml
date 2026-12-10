@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawables looked up by name (chapter art), so the release build must not strip them. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@drawable/bg_*,@drawable/o_*,@drawable/p_*,@drawable/b_*,@drawable/ov_*" />
